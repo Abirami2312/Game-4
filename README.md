@@ -2,6 +2,12 @@
 
 A single-screen 2D HTML5 Canvas / JavaScript scale-driven horror game.
 
+## Features
+- Two sectors with progressive difficulty
+- Pantograph scaling between a miniature pad and giant wall
+- Procedural Web Audio ambience and impact effects
+- Keyboard and mouse controls with responsive canvas scaling
+
 ## How to Run
 1. Extract the ZIP archive.
 2. Open `index.html` in any modern desktop web browser (Chrome, Firefox, Edge, Safari). No build tools or local server required.
